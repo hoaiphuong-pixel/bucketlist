@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "label": "Test shared",
+      "icon": "⭐",
+      "m": true,
+      "p": false
+    }
+  ]
+}
